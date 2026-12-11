@@ -9,7 +9,6 @@ export const metadata = {
   },
   description: 'طراحی و ساخت مشعل‌های صنعتی و بویلری، تجهیزات هوای صنعتی و راهکارهای حرارتی ژوپن گاز.',
   applicationName: 'Joupan Gas',
-  icons: { icon: '/favicon.svg' },
   alternates: { languages: { fa: '/fa', en: '/en' } },
   openGraph: {
     type: 'website',

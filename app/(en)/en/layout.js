@@ -9,7 +9,6 @@ export const metadata = {
   },
   description: 'Industrial and boiler burners, industrial air equipment and thermal engineering solutions by Joupan Gas.',
   applicationName: 'Joupan Gas',
-  icons: { icon: '/favicon.svg' },
   alternates: { languages: { fa: '/fa', en: '/en' } },
   openGraph: {
     type: 'website',

@@ -97,3 +97,7 @@ Open `preview.html` in a browser to preview the six-slide hero interaction witho
 ## Official logo and header refinement
 
 The current header uses the transparent official Joupan Gas logo supplied by the client at `public/images/joupan-gas-logo.png`. The simpler original single-row header direction is retained; the later contact-strip / mega-menu redesign is not used. The sticky header subtly compacts on scroll, and the responsive product dropdown remains compact. See `docs/07-official-logo-and-header-polish.md` for details.
+
+## Official favicon
+
+The official Joupan Gas logo is integrated through Next.js App Router metadata files in `app/favicon.ico`, `app/icon.png`, and `app/apple-icon.png`. Do not restore the old `public/favicon.svg` placeholder or add an explicit `icons: { icon: '/favicon.svg' }` override to the language layouts.
