@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+ <defs><linearGradient id="bgf" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#59656e"/><stop offset=".55" stop-color="#222b31"/><stop offset="1" stop-color="#141a1e"/></linearGradient><radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 300 -390 0 760 620)" gradientUnits="userSpaceOnUse"><stop stop-color="#f17832" stop-opacity=".75"/><stop offset="1" stop-color="#b51f2c" stop-opacity="0"/></radialGradient><pattern id="gf" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0V50" stroke="#fff" stroke-opacity=".1"/></pattern></defs>
+ <rect width="1200" height="900" fill="url(#bgf)"/><rect width="1200" height="900" fill="url(#gf)"/>
+ <path d="M0 175 1200 20M0 265 1200 110M0 355 1200 200" stroke="#cbd3d8" stroke-opacity=".25" stroke-width="22"/>
+ <path d="M150 0v900M410 0v900M670 0v900M930 0v900" stroke="#c4cdd1" stroke-opacity=".16" stroke-width="18"/>
+ <path d="M0 700h1200v200H0z" fill="#0d1317"/><ellipse cx="760" cy="635" rx="390" ry="260" fill="url(#glow)"/>
+ <path d="M450 365h430v300H450z" fill="#252e34" stroke="#c2cbd0" stroke-opacity=".6" stroke-width="8"/><path d="M495 420h340v215H495z" fill="#10161b" stroke="#7d8991" stroke-width="5"/>
+ <path d="M530 610c60-165 145-165 202 0" stroke="#ffb34e" stroke-width="20" stroke-linecap="round"/><path d="M560 610c47-125 99-130 147 0" stroke="#e95a32" stroke-width="12" stroke-linecap="round"/>
+ <path d="M120 690h960M190 690v160m820-160v160" stroke="#87939b" stroke-width="20"/><path d="M285 690v-150h90v150m450 0V455h95v235" stroke="#9ca7ad" stroke-width="22"/>
+ <g fill="#e5ecef" font-family="Arial,sans-serif" font-size="16" letter-spacing="3"><text x="85" y="95">INDUSTRIAL FACILITY</text><text x="85" y="830">JOUPAN GAS / MANUFACTURING</text></g>
+</svg>

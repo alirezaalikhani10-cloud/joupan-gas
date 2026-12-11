@@ -1,0 +1,33 @@
+category,name,direct_url,observed_quality_or_status,recommended_use,notes
+brand,Current website logo,https://joupangas.com/wp-content/uploads/2024/02/logo-main-180x90.png,180x90 small image,temporary header mockup only,Request vector master SVG AI EPS or high resolution PNG
+hero,Slider flame photo,https://joupangas.com/wp-content/uploads/2022/08/slider5.png,Existing homepage visual,interim hero background subject to visual check,Older asset; original dimensions and rights to be checked
+hero,Slider factory pipeline photo,https://joupangas.com/wp-content/uploads/2023/03/slider6.png,Existing homepage visual,industrial secondary section,Appears yellow industrial equipment/pipeline inside factory
+product,Slider fan / impeller photo,https://joupangas.com/wp-content/uploads/2022/06/slider4.png,Existing homepage visual,fan/exhauster section,May be suitable for product family card after resolution check
+product,Slider burner components photo,https://joupangas.com/wp-content/uploads/2022/06/slider3.png,Existing homepage visual,industrial burner category section,Array of metal burner heads/components
+product,Red burner and gas train assembly,https://joupangas.com/wp-content/uploads/2022/06/Group-40@2xwpmonsterco-min.png,Existing white-background cutout,product catalog/technical card,Check exact model and high-resolution source
+factory,Factory photo 788x631,https://joupangas.com/wp-content/uploads/2022/06/karkhane1-1-788x631.jpg,788x631 derivative,about/manufacturing interim image,Request original high-resolution photograph
+factory,Factory photo 810x690,https://joupangas.com/wp-content/uploads/2022/06/karkhane1-810x690.jpg,810x690 derivative,about/manufacturing interim image,Similar exterior/workshop scene; deduplicate against other factory image
+reject,About page stock photo,https://joupangas.com/wp-content/uploads/2022/06/about-us1-810x690.png,Generic stock-style image,do not use as a company-specific image,Replace with real team/factory photo
+customer-logo,Esfahan Steel logo,https://joupangas.com/wp-content/uploads/2022/10/EsfahanSteel-logo-LimooGraphic-3-300x300.jpg,300x300 derivative,customer strip after permission,Verify relationship and permission to publish
+customer-logo,Bama Mines logo,https://joupangas.com/wp-content/uploads/2024/06/معادن-باما-300x300.jpg,300x300 derivative,customer strip after permission,Verify relationship and permission to publish
+customer-logo,Central Iron Ore company logo,https://joupangas.com/wp-content/uploads/2024/06/سنگ-آهن-مرکزی-ایران-300x300.jpg,300x300 derivative,customer strip after permission,Verify relationship and permission to publish
+customer-logo,Zob-e-Roy Isfahan logo,https://joupangas.com/wp-content/uploads/2024/06/شرکت-ذوب-روی-اصفهان-300x300.jpg,300x300 derivative,customer strip after permission,Verify relationship and permission to publish
+customer-logo,Isfahan Alloy Steel logo,https://joupangas.com/wp-content/uploads/2024/06/صنعت-فولاد-آلیاژی-اصفهان.jpg,unknown dimensions,customer strip after permission,Verify relationship and permission to publish
+customer-logo,Mobarakeh Steel logo,https://joupangas.com/wp-content/uploads/2024/06/فولاد-مبارکه-300x300.jpg,300x300 derivative,customer strip after permission,Verify relationship and permission to publish
+customer-logo,Loshan Power Plant logo,https://joupangas.com/wp-content/uploads/2024/06/نیروگاه-لوشان.jpg,unknown dimensions,customer strip after permission,Verify relationship and permission to publish
+customer-logo,Shiraz petrochemical logo,https://joupangas.com/wp-content/uploads/2024/06/download1-150x150.png,150x150 derivative,customer strip after permission,Verify exact company identity and relationship
+customer-logo,Additional steel/industrial logo,https://joupangas.com/wp-content/uploads/2024/06/86-1-150x150.jpg,150x150 derivative,customer strip after permission,Identify company precisely and verify permission
+product-image,MMGB9100 burner image,https://joupangas.com/wp-content/uploads/2022/08/MMGB9100-1-1-300x300.jpg,300x300 derivative,product thumbnail only,Request original product render/photo
+product-image,BGB6100 burner image,https://joupangas.com/wp-content/uploads/2022/08/BGB6100-3-300x300.jpg,300x300 derivative,product thumbnail only,Check model family and current availability
+product-image,BGB6100 gas burner image,https://joupangas.com/wp-content/uploads/2022/08/BGB6100-gas1-300x300.jpg,300x300 derivative,product thumbnail only,Check model family and current availability
+product-image,BGB6100 light oil burner image,https://joupangas.com/wp-content/uploads/2022/08/BGB6100-light-oil1-300x300.jpg,300x300 derivative,product thumbnail only,Check model family and current availability
+technical-drawing,IB-870-GL-LN technical drawing,https://joupangas.com/wp-content/uploads/2022/08/IB-870-GL-LN.png,diagram not a hero photograph,product technical tab,Check dimension labels and model revision
+news-photo,2025 oil and gas exhibition photo IMG_8851,https://joupangas.com/wp-content/uploads/2025/07/IMG_8851-1024x1024.jpg,1024x1024,news/exhibition gallery,Confirm date and caption
+news-photo,2025 oil and gas exhibition photo IMG_8845,https://joupangas.com/wp-content/uploads/2025/07/IMG_8845-1024x1024.jpg,1024x1024,news/exhibition gallery,Confirm date and caption
+news-photo,2025 oil and gas exhibition photo IMG_8834,https://joupangas.com/wp-content/uploads/2025/07/IMG_8834-1024x1024.jpg,1024x1024,news/exhibition gallery,Confirm date and caption
+news-photo,2025 oil and gas exhibition photo IMG_8807,https://joupangas.com/wp-content/uploads/2025/07/IMG_8807-1024x1024.jpg,1024x1024,news/exhibition gallery,Confirm date and caption
+project-photo,TOP-Lance Mobarakeh news clipping,https://joupangas.com/wp-content/uploads/2026/02/Top-lance-mobarakeh-1.jpg,newspaper clipping / not clean project photo,context/article evidence only,Not suitable as clean landing hero; request manufacturing and installation photos
+catalogue-pdf,2022 company product catalogue,https://joupangas.com/wp-content/uploads/2022/11/catalogue6.pdf,older PDF catalogue,legacy content extraction and product taxonomy,Engineering to confirm current specs before republishing
+catalogue-pdf,2024 fan-separated burner catalogue,https://joupangas.com/wp-content/uploads/2024/06/کاتالوگ-مشعل-فن-جدا.pdf,PDF brochure,DBB/fan-separated burner information,Validate model data and current availability
+catalogue-pdf,IB-50 to IB-1100-GL-LN catalogue,https://joupangas.com/wp-content/uploads/2022/11/IB-50-1100-GL-LN.pdf,7-page PDF,product-data source,Legacy PDF; engineering approval required
+catalogue-pdf,FGB burner catalogue,https://joupangas.com/wp-content/uploads/2022/10/FGB.pdf,PDF brochure,product-data source,Legacy PDF; engineering approval required
