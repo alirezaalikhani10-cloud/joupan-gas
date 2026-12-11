@@ -90,6 +90,10 @@ See `docs/02-asset-manifest.csv` for the legacy image, logo, catalogue and drawi
 
 The source package is prepared with Next.js App Router metadata conventions and GSAP. JavaScript/JSX files were parsed with the globally available TypeScript parser and no syntax errors were found. A full Next.js production build was not run because dependency installation could not reach the npm registry in the authoring environment. Run `npm install` and `npm run build` in an environment with registry access before deployment. No `package-lock.json` is included because the dependency graph could not be resolved here.
 
-## Header update — Rev 2
+## Hero slider preview
 
-The shared header now follows a premium sticky pattern: a compact contact/utility strip, a primary navigation row that remains visible while scrolling, and a collapsed state that hides the utility strip and reduces header height. The Products menu is a three-column mega menu on desktop and a collapsible stacked menu on mobile. Keyboard Escape, outside-click closing, accessible expanded/current state attributes, visible focus, and reduced-motion support are included. See `docs/06-header-design-and-behavior.md` and `preview.html` for the static interaction preview.
+Open `preview.html` in a browser to preview the six-slide hero interaction without starting Next.js. The preview uses local illustration fallbacks; the Next.js app uses the legacy site's original image URLs when they are reachable.
+
+## Official logo and header refinement
+
+The current header uses the transparent official Joupan Gas logo supplied by the client at `public/images/joupan-gas-logo.png`. The simpler original single-row header direction is retained; the later contact-strip / mega-menu redesign is not used. The sticky header subtly compacts on scroll, and the responsive product dropdown remains compact. See `docs/07-official-logo-and-header-polish.md` for details.

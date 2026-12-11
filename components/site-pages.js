@@ -6,6 +6,7 @@ import { ProductCatalog } from './product-catalog';
 import { MediaImage } from './media-image';
 import { InquiryForm } from './inquiry-form';
 import { Icon } from './icon';
+import { HeroSlider } from './hero-slider';
 
 function Eyebrow({ children, light = false }) {
   return <span className={`eyebrow ${light ? 'eyebrow--light' : ''}`}><i />{children}</span>;
@@ -43,38 +44,9 @@ function TextLink({ href, children, light = false }) {
 export function HomePage({ locale }) {
   const fa = locale === 'fa';
   const t = labels[locale];
-  const heroImage = 'https://joupangas.com/wp-content/uploads/2023/03/slider6.png';
   return (
     <div className="home-page">
-      <section className="hero" data-hero>
-        <div className="hero__backdrop" />
-        <div className="container hero__grid">
-          <div className="hero__copy">
-            <span className="hero__kicker" data-hero-kicker><i />{fa ? 'مهندسی احتراق و راهکارهای حرارتی' : 'COMBUSTION ENGINEERING & THERMAL SYSTEMS'}</span>
-            <h1 data-hero-title>{fa ? <>مهندسی حرارت،<br /><em>از طراحی تا ساخت.</em></> : <>Thermal engineering.<br /><em>From design to build.</em></>}</h1>
-            <p data-hero-copy>{fa ? 'طراحی و ساخت مشعل‌های صنعتی و بویلری، تجهیزات هوای صنعتی و راهکارهای حرارتی برای فرایندهای تولیدی.' : 'Industrial and boiler burners, industrial air equipment and thermal solutions engineered for demanding production processes.'}</p>
-            <div className="hero__actions" data-hero-actions>
-              <Link href={`/${locale}/contact`} className="button button--red">{t.inquiry}<Icon name="arrow" size={17} /></Link>
-              <Link href={`/${locale}/products`} className="button button--outline-light">{t.explore}<Icon name="arrow" size={16} /></Link>
-            </div>
-            <div className="hero__microcopy" data-hero-copy><span>{fa ? '۱۳۵۷' : 'EST. 1357 SH'}</span><i />{fa ? 'پشتوانه‌ای از تجربه صنعتی' : 'A foundation in industrial experience'}</div>
-          </div>
-          <div className="hero__visual" data-hero-index>
-            <div className="hero__image" data-hero-image>
-              <MediaImage src={heroImage} alt={fa ? 'تصویر شعله صنعتی از آرشیو وب‌سایت ژوپن گاز' : 'Industrial flame image from the Joupan Gas website archive'} priority fallback="burner" sizes="(max-width: 900px) 100vw, 52vw" />
-              <div className="hero__image-shade" />
-            </div>
-            <div className="hero__visual-note"><span>01 / 06</span><span>{fa ? 'سیستم‌های احتراق' : 'COMBUSTION SYSTEMS'}</span></div>
-            <div className="hero__vertical-label">JOUPAN GAS / THERMAL ENGINEERING</div>
-            <div className="hero__crosshair" aria-hidden="true"><span /><span /></div>
-          </div>
-        </div>
-        <div className="hero__bottom container">
-          <span>{fa ? 'طراحی مهندسی • تولید صنعتی • راهکار سفارشی' : 'ENGINEERING DESIGN • INDUSTRIAL MANUFACTURING • CUSTOM SOLUTIONS'}</span>
-          <a href="#capabilities"><span className="scroll-dot" />{fa ? 'برای کشف بیشتر اسکرول کنید' : 'SCROLL TO EXPLORE'}</a>
-          <span className="hero__coordinates">{fa ? 'اصفهان / ایران' : 'ISFAHAN / IRAN'}</span>
-        </div>
-      </section>
+      <HeroSlider locale={locale} />
 
       <section className="proof-strip" id="capabilities">
         <div className="container proof-strip__grid">

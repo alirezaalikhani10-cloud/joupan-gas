@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import { companyFacts, labels } from '@/lib/site-data';
 import { Icon } from './icon';
@@ -10,9 +11,8 @@ export function SiteFooter({ locale }) {
       <div className="container">
         <div className="footer-main">
           <div className="footer-brand-block">
-            <Link href={`/${locale}`} className="brand brand--footer">
-              <span className="brand__mark"><Icon name="flame" size={25} /></span>
-              <span className="brand__type"><strong>JOUPAN GAS</strong><small>THERMAL ENGINEERING</small></span>
+            <Link href={`/${locale}`} className="brand brand--footer" aria-label={fa ? 'صفحه اصلی ژوپن گاز' : 'Joupan Gas home'}>
+              <Image src="/images/joupan-gas-logo.png" alt={fa ? 'لوگوی ژوپن گاز' : 'Joupan Gas logo'} width={266} height={126} className="brand__logo" />
             </Link>
             <p>{fa ? 'طراحی و ساخت مشعل‌های صنعتی و بویلری، تجهیزات هوای صنعتی و راهکارهای حرارتی.' : 'Industrial and boiler burners, industrial air equipment and thermal engineering solutions.'}</p>
           </div>
